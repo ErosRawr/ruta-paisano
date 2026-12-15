@@ -43,7 +43,7 @@ nav a:hover{background:var(--sand)}nav a.on{background:var(--brown);color:#fff}
 .card:hover{transform:translateY(-3px)}.card .ph{border-radius:0;min-height:170px}
 .card .in{padding:16px 18px 18px}.card p{margin:0;font-size:.95rem;opacity:.85}
 .badge{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;background:var(--sand);color:var(--brown);padding:3px 9px;border-radius:999px;margin-bottom:8px}
-.badge.f{background:var(--terra);color:#fff}
+.badge.f{background:var(--terra);color:#fff}.badge.ok{background:var(--olive);color:#fff}.badge{margin-right:6px}
 .alt{background:var(--sand)}.dark{background:var(--brown);color:#fff}.dark .btn{background:var(--terra)}
 .note{border-left:4px solid var(--olive);background:#fff;padding:12px 16px;border-radius:0 var(--r) var(--r) 0;font-size:.95rem}
 .ph-card{border:2px dashed var(--olive);background:transparent}.ph-card .in{opacity:.75}
@@ -98,14 +98,14 @@ nav a{padding:14px 12px;border-radius:10px}
 </div>
 
 <div class="page" id="descubre"><section class="blk"><div class="wrap">
- <h2 data-i18n="discH"></h2><p class="lead" data-i18n="discP"></p><div class="grid" id="placesDisc"></div>
- <h2 style="margin-top:56px" data-i18n="churchH"></h2><p class="lead" data-i18n="churchP"></p><ol class="plain" id="churches"></ol>
+ <h2 data-i18n="discH"></h2><p class="lead" data-i18n="discP"></p><p class="note" style="margin-bottom:24px" data-i18n="legend"></p><div class="grid" id="placesDisc"></div>
+ <h2 style="margin-top:56px" data-i18n="churchH"></h2><p class="lead" data-i18n="churchP"></p><span class="badge ok" data-i18n="confirmed"></span><ol class="plain" id="churches"></ol>
  <h3 data-i18n="nearbyH"></h3><p data-i18n="nearbyP"></p></div></section></div>
 
 <div class="page" id="hospedaje"><section class="blk"><div class="wrap" id="stayPage"></div></section></div>
 
 <div class="page" id="mapa"><section class="blk"><div class="wrap">
- <h2 data-i18n="mapH"></h2><p class="lead" data-i18n="mapP"></p>
+ <h2 data-i18n="mapH"></h2><p class="lead" data-i18n="mapP"></p><p class="note" style="margin-bottom:24px" data-i18n="legend"></p>
  <div class="mapgrid"><div class="mapcol"><svg id="map" viewBox="0 0 420 660" role="group" data-aria="mapAlt"></svg><p class="note" style="margin-top:12px" data-i18n="mapNote"></p></div>
  <div id="panel" aria-live="polite"></div><ol id="stops"></ol></div>
 </div></section></div>
@@ -131,21 +131,21 @@ heroAlt:"Imagen de portada pendiente: paisaje del desierto de Coahuila",explore:
 reelH:"Monclova en imágenes",reelP:"Imágenes de ejemplo. Se sustituirán por fotografía real de la ciudad.",
 t1:"Paisaje del desierto",t2:"Monumentos y templos",t3:"Cultura y tradiciones",t4:"Sabores locales",t5:"Experiencias",
 placesH:"Lugares para explorar",placesP:"Cinco paradas para empezar. Las descripciones se completarán cuando se verifiquen.",
-pending:"Por verificar",stayH:"Dónde dormir y comer",stayP:"Estos espacios están reservados para negocios verificados. Aquí no se hacen reservaciones ni pagos.",
+pending:"Por verificar",confirmed:"Confirmado",legend:"Confirmado: aparece en los documentos del proyecto recibidos. Por verificar: falta confirmarlo con fuentes oficiales.",cErm:"Por verificar si es el mismo lugar que la Iglesia de Santiago Apóstol, que el material recibido también llama «Iglesia Ermita».",sLar:"Parada propuesta entre Piedras Negras y Monclova en el documento del proyecto. Su función exacta está por confirmar.",stayH:"Dónde dormir y comer",stayP:"Estos espacios están reservados para negocios verificados. Aquí no se hacen reservaciones ni pagos.",
 hotelsH:"Hospedaje",dineH:"Restaurantes",hotelPh:"Hotel por confirmar",dinePh:"Restaurante por confirmar",phTag:"Información pendiente",phDesc:"Nombre, ubicación y datos de contacto se agregarán tras verificarlos.",
 routeH:"Monclova es una parada de un viaje más grande",routeP:"La Ruta del Paisano propone un recorrido por carretera de Chicago a la Basílica de Guadalupe. Monclova sería el primer descanso con sentido después de la frontera.",viewMap:"Ver el mapa de la ruta",
 discH:"Descubre Monclova",discP:"Fe, historia y desierto en una ciudad que vale más que una parada de gasolina.",
-churchH:"Ruta de las Iglesias",churchP:"Recorrido de Monclova a Cuatro Ciénegas, según el material de Camino de las Iglesias (por confirmar).",
+churchH:"Ruta de las Iglesias",churchP:"Recorrido de Monclova a Cuatro Ciénegas, según el material de Camino de las Iglesias.",
 nearbyH:"Cerca de Monclova",nearbyP:"Cuatro Ciénegas y otros destinos de la región aparecerán aquí como extensiones del viaje.",
 mapH:"Mapa de la ruta",mapP:"La ruta propuesta de Chicago a la Basílica de Guadalupe, con Monclova como parada destacada. Toca un punto para ver su información.",
 mapNote:"Ilustración esquemática, no a escala. Es una propuesta del proyecto, no indicaciones de manejo confirmadas. No se publican distancias ni tiempos hasta verificar caminos y paradas.",
 mapAlt:"Mapa esquemático de la ruta propuesta",us:"EE. UU.",mx:"MÉXICO",featured:"Parada destacada",
 aboutH:"Sobre la Ruta del Paisano",
 about1:"Una iniciativa para que los mexicanos que viven en Estados Unidos y viajan por carretera a México encuentren en el camino lugares dignos de quedarse: iglesias, comida, hospedaje y comercio local.",
-about2:"La ruta propuesta parte de Chicago, entra por Piedras Negras, pasa por Monclova, Cuatro Ciénegas, Parras, Zacatecas, San Luis Potosí, Guanajuato y Querétaro, y termina en la Basílica de Guadalupe.",
+about2:"La ruta propuesta parte de Chicago, pasa por Piedras Negras y Laredo, sigue por Monclova, Cuatro Ciénegas, Parras, Zacatecas, San Luis Potosí, Guanajuato y Querétaro, y termina en la Basílica de Guadalupe.",
 statusH:"Estado del proyecto",status:"Este sitio es un prototipo. La ruta, los lugares y los negocios son propuestas en planeación. No publicamos cifras económicas, distancias ni tiempos hasta que estén verificados.",
 contactH:"Contacto",contactPh:"Correo: [por definir]\nWhatsApp: [por definir]",socialH:"Redes sociales",socialPh:"Facebook: [por definir]\nInstagram: [por definir]",langH:"Idioma",proto:"Prototipo. Contenido sujeto a verificación.",
-sChi:"Punto de partida propuesto de la ruta.",sPn:"Cruce fronterizo propuesto para entrar a México.",sMon:"Parada destacada. Aquí empieza la Ruta de las Iglesias, en el Cristo del Consuelo.",sCua:"Extensión regional: destino de la Ruta de las Iglesias.",sPend:"Parada propuesta. Contenido por verificar.",sBas:"Destino final de la ruta propuesta.",
+sChi:"Punto de partida propuesto de la ruta.",sPn:"Cruce fronterizo propuesto.",sMon:"Parada destacada. Aquí empieza la Ruta de las Iglesias, en el Cristo del Consuelo.",sCua:"Extensión regional: destino de la Ruta de las Iglesias.",sPend:"Parada propuesta. Contenido por verificar.",sBas:"Destino final de la ruta propuesta.",
 cCris:"Cueva de los Milagros, punto de inicio del recorrido de la Ruta de las Iglesias.",cIgl:"Recorrido de iglesias de Monclova a Cuatro Ciénegas. Santiago Apóstol (Iglesia Ermita) es la segunda parada."},
 en:{nHome:"Home",nDisc:"Discover Monclova",nStay:"Stay & Dine",nMap:"Route Map",nAbout:"About the Route",menu:"Menu",
 tagline:"Explore the oasis hidden in the Mexican desert.",
@@ -154,21 +154,21 @@ heroAlt:"Cover image pending: Coahuila desert landscape",explore:"Explore Monclo
 reelH:"Monclova in pictures",reelP:"Sample images. They will be replaced with real photography of the city.",
 t1:"Desert landscape",t2:"Monuments and churches",t3:"Culture and traditions",t4:"Local flavors",t5:"Experiences",
 placesH:"Places to explore",placesP:"Five stops to start with. Descriptions will be completed once verified.",
-pending:"To be verified",stayH:"Where to stay and eat",stayP:"These spaces are reserved for verified businesses. No bookings or payments happen here.",
+pending:"To be verified",confirmed:"Confirmed",legend:"Confirmed: appears in the project documents received. To be verified: still needs confirmation from official sources.",cErm:"To be verified whether this is the same place as the Church of Santiago Apóstol, which the material received also calls “Iglesia Ermita”.",sLar:"Stop proposed between Piedras Negras and Monclova in the project document. Its exact role is to be confirmed.",stayH:"Where to stay and eat",stayP:"These spaces are reserved for verified businesses. No bookings or payments happen here.",
 hotelsH:"Stay",dineH:"Dine",hotelPh:"Hotel to be confirmed",dinePh:"Restaurant to be confirmed",phTag:"Information pending",phDesc:"Name, location and contact details will be added once verified.",
 routeH:"Monclova is one stop on a bigger journey",routeP:"Ruta del Paisano proposes a road trip from Chicago to the Basilica of Guadalupe. Monclova would be the first meaningful rest after the border.",viewMap:"See the route map",
 discH:"Discover Monclova",discP:"Faith, history and desert in a city worth more than a gas stop.",
-churchH:"Church Route",churchP:"A route from Monclova to Cuatro Ciénegas, based on Camino de las Iglesias material (to be confirmed).",
+churchH:"Church Route",churchP:"A route from Monclova to Cuatro Ciénegas, based on Camino de las Iglesias material.",
 nearbyH:"Near Monclova",nearbyP:"Cuatro Ciénegas and other regional destinations will appear here as extensions of the trip.",
 mapH:"Route map",mapP:"The proposed route from Chicago to the Basilica of Guadalupe, with Monclova as the featured stop. Tap a point to see its details.",
 mapNote:"Schematic illustration, not to scale. This is the project's proposal, not confirmed driving directions. No distances or times are published until roads and stops are verified.",
 mapAlt:"Schematic map of the proposed route",us:"U.S.",mx:"MEXICO",featured:"Featured stop",
 aboutH:"About Ruta del Paisano",
 about1:"An initiative to help Mexicans living in the United States who drive to Mexico find places worth staying along the way: churches, food, lodging and local shops.",
-about2:"The proposed route starts in Chicago, crosses at Piedras Negras, passes through Monclova, Cuatro Ciénegas, Parras, Zacatecas, San Luis Potosí, Guanajuato and Querétaro, and ends at the Basilica of Guadalupe.",
+about2:"The proposed route starts in Chicago, passes through Piedras Negras and Laredo, continues through Monclova, Cuatro Ciénegas, Parras, Zacatecas, San Luis Potosí, Guanajuato and Querétaro, and ends at the Basilica of Guadalupe.",
 statusH:"Project status",status:"This site is a prototype. The route, places and businesses are proposals under planning. We do not publish economic figures, distances or times until they are verified.",
 contactH:"Contact",contactPh:"Email: [to be defined]\nWhatsApp: [to be defined]",socialH:"Social media",socialPh:"Facebook: [to be defined]\nInstagram: [to be defined]",langH:"Language",proto:"Prototype. Content subject to verification.",
-sChi:"Proposed starting point of the route.",sPn:"Proposed border crossing into Mexico.",sMon:"Featured stop. The Church Route begins here, at Cristo del Consuelo.",sCua:"Regional extension: destination of the Church Route.",sPend:"Proposed stop. Content to be verified.",sBas:"Final destination of the proposed route.",
+sChi:"Proposed starting point of the route.",sPn:"Proposed border crossing.",sMon:"Featured stop. The Church Route begins here, at Cristo del Consuelo.",sCua:"Regional extension: destination of the Church Route.",sPend:"Proposed stop. Content to be verified.",sBas:"Final destination of the proposed route.",
 cCris:"Cueva de los Milagros, starting point of the Church Route.",cIgl:"A route of churches from Monclova to Cuatro Ciénegas. Santiago Apóstol (Iglesia Ermita) is the second stop."}
 };
 let lang="es",sel="mon";
@@ -178,23 +178,24 @@ const PAL=[["#d6a96e","#b65a3c"],["#c9b48a","#6b7048"],["#b65a3c","#5b3a29"],["#
 const ph=(cap,i,cls="")=>`<div class="ph ${cls}" role="img" aria-label="${cap}" style="--c1:${PAL[i%5][0]};--c2:${PAL[i%5][1]}"><small>${t("photo")}</small><span>${cap}</span></div>`;
 
 const PLACES=[
-{n:"Cristo del Consuelo",d:"cCris"},{n:"Ruta de las Iglesias / Santiago Apóstol",d:"cIgl"},
-{n:"Parque Xochipilli"},{n:"Callejón del Diablo"},{n:"La Ermita"}];
+{n:"Cristo del Consuelo",d:"cCris",ok:1},{n:{es:"Ruta de las Iglesias / Santiago Apóstol",en:"Church Route / Santiago Apóstol"},d:"cIgl",ok:1},
+{n:"Parque Xochipilli"},{n:"Callejón del Diablo"},{n:"La Ermita",d:"cErm"}];
 const STOPS=[
-{id:"chi",x:340,y:45,n:"Chicago, Illinois",s:"Chicago",d:"sChi"},
-{id:"pn",x:130,y:195,n:"Piedras Negras, Coahuila",s:"Piedras Negras",d:"sPn"},
-{id:"mon",x:200,y:300,n:"Monclova, Coahuila",s:"Monclova",d:"sMon",m:1},
-{id:"cua",x:120,y:355,n:"Cuatro Ciénegas, Coahuila",s:"Cuatro Ciénegas",d:"sCua"},
+{id:"chi",x:340,y:45,n:"Chicago, Illinois",s:"Chicago",d:"sChi",ok:1},
+{id:"pn",x:130,y:195,n:"Piedras Negras, Coahuila",s:"Piedras Negras",d:"sPn",ok:1},
+{id:"lar",x:215,y:245,n:"Laredo",s:"Laredo",d:"sLar"},
+{id:"mon",x:200,y:300,n:"Monclova, Coahuila",s:"Monclova",d:"sMon",m:1,ok:1},
+{id:"cua",x:120,y:355,n:"Cuatro Ciénegas, Coahuila",s:"Cuatro Ciénegas",d:"sCua",ok:1},
 {id:"par",x:140,y:410,n:"Parras, Coahuila",s:"Parras",d:"sPend"},
 {id:"zac",x:190,y:455,n:"Zacatecas, Zacatecas",s:"Zacatecas",d:"sPend"},
 {id:"slp",x:250,y:500,n:"San Luis Potosí, San Luis Potosí",s:"San Luis Potosí",d:"sPend"},
 {id:"gua",x:215,y:545,n:"Guanajuato, Guanajuato",s:"Guanajuato",d:"sPend"},
 {id:"que",x:260,y:585,n:"Querétaro, Querétaro",s:"Querétaro",d:"sPend"},
-{id:"bas",x:310,y:625,n:{es:"Basílica de Guadalupe, Ciudad de México",en:"Basilica of Guadalupe, Mexico City"},s:{es:"Basílica de Guadalupe",en:"Basilica of Guadalupe"},d:"sBas"}];
+{id:"bas",x:310,y:625,n:{es:"Basílica de Guadalupe, Ciudad de México",en:"Basilica of Guadalupe, Mexico City"},s:{es:"Basílica de Guadalupe",en:"Basilica of Guadalupe"},d:"sBas",ok:1}];
 const CHURCHES=["Cueva de los Milagros, Cristo del Consuelo (Monclova)","Iglesia de Santiago Apóstol (Iglesia Ermita)","Iglesia de San Francisco de Asís","Cristo de la Bartola","Iglesia de San Buenaventura","Iglesia de Nadadores","Iglesia de Sacramento","Iglesia de La Madrid","Iglesia de San José (Cuatro Ciénegas)"];
 const nm=v=>typeof v==="string"?v:v[lang];
 
-function cards(){return PLACES.map((p,i)=>`<article class="card">${ph(p.n,i)}<div class="in"><h3>${p.n}</h3>${p.d?`<p>${t(p.d)}</p>`:`<span class="badge">${t("pending")}</span>`}</div></article>`).join("")}
+function cards(){return PLACES.map((p,i)=>`<article class="card">${ph(nm(p.n),i)}<div class="in"><span class="badge${p.ok?" ok":""}">${t(p.ok?"confirmed":"pending")}</span><h3>${nm(p.n)}</h3>${p.d?`<p>${t(p.d)}</p>`:""}</div></article>`).join("")}
 function stay(){const blk=(h,k,o)=>`<h3>${t(h)}</h3><div class="grid" style="margin-bottom:32px">${[1,2,3].map(i=>`<article class="card ph-card"><div class="in"><span class="badge">${t("phTag")}</span><h3>${t(k)} ${i}</h3><p>${t("phDesc")}</p></div></article>`).join("")}</div>`;
 return `<h2>${t("stayH")}</h2><p class="note" style="margin-bottom:28px">${t("stayP")}</p>${blk("hotelsH","hotelPh")}${blk("dineH","dinePh")}`}
 function map(){const pts=STOPS.map(s=>s.x+","+s.y).join(" ");
@@ -203,7 +204,7 @@ h+=`<polyline points="${pts}" fill="none" stroke="#6b7048" stroke-width="3" stro
 h+=STOPS.map(s=>{const e=s.x>=250;return `<g class="mk${s.m?" m":""}${s.id===sel?" sel":""}" data-id="${s.id}" tabindex="0" role="button" aria-label="${nm(s.n)}"><circle cx="${s.x}" cy="${s.y}" r="22" fill="transparent"/>${s.m?`<circle cx="${s.x}" cy="${s.y}" r="24" fill="#b65a3c" opacity=".2"/>`:""}<circle class="d" cx="${s.x}" cy="${s.y}" r="${s.m?13:8}"/><text x="${s.x+(e?-18:18)}" y="${s.y+5}" text-anchor="${e?"end":"start"}">${nm(s.s)}</text></g>`}).join("");
 document.getElementById("map").innerHTML=h}
 function panel(){const s=STOPS.find(x=>x.id===sel);
-document.getElementById("panel").innerHTML=`${s.m?`<span class="badge f">${t("featured")}</span>`:""}<h3>${nm(s.n)}</h3><p style="margin:0">${t(s.d)}</p>`;
+document.getElementById("panel").innerHTML=`${s.m?`<span class="badge f">${t("featured")}</span>`:""}<span class="badge${s.ok?" ok":""}">${t(s.ok?"confirmed":"pending")}</span><h3>${nm(s.n)}</h3><p style="margin:0">${t(s.d)}</p>`;
 document.getElementById("stops").innerHTML=STOPS.map(x=>`<li><button data-id="${x.id}" class="${x.m?"m ":""}${x.id===sel?"sel":""}">${STOPS.indexOf(x)+1}. ${nm(x.n)}</button></li>`).join("")}
 function pick(id){sel=id;map();panel()}
 
