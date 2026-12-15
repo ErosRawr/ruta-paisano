@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta del Paisano · Monclova</title>
+<meta name="description" content="Ruta del Paisano propone un viaje por carretera de Chicago a la Basílica de Guadalupe. Descubre Monclova, Coahuila.">
+<meta property="og:type" content="website"><meta property="og:title" content="Ruta del Paisano · Monclova"><meta property="og:description" content="Un viaje por carretera de Chicago a la Basílica de Guadalupe, con parada en Monclova, Coahuila."><meta property="og:locale" content="es_MX">
+<meta name="theme-color" content="#b65a3c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23b65a3c'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#inicio">Ruta del Paisano</a>
+<nav id="nav">
+<a href="#inicio" data-i18n="nHome"></a><a href="#descubre" data-i18n="nDisc"></a><a href="#hospedaje" data-i18n="nStay"></a><a href="#mapa" data-i18n="nMap"></a><a href="#ruta" data-i18n="nAbout"></a>
+</nav>
+<div class="lang" role="group" aria-label="Idioma / Language"><button data-l="es">ES</button><button data-l="en">EN</button></div>
+<button id="menu" data-aria="menu" aria-expanded="false">☰</button>
+</div></header>
+
+<main>
+<div class="page" id="inicio">
+ <div class="hero" role="img" data-aria="heroAlt"><span class="tag" data-i18n="photo"></span><div class="wrap">
+  <p class="eyebrow" data-i18n="heroEye"></p><h1 data-i18n="tagline"></h1><p data-i18n="heroP"></p><div class="cta"><a class="btn" href="#descubre" data-i18n="explore"></a><a class="btn ghost" href="#mapa" data-i18n="heroRoute"></a></div></div></div>
+ <section class="blk"><div class="wrap"><p class="eyebrow" data-i18n="whyE"></p><h2 data-i18n="whyH"></h2><p class="lead" data-i18n="whyP"></p><div class="grid" id="why"></div></div></section>
+ <section class="blk"><div class="wrap"><h2 data-i18n="reelH"></h2><p class="lead" data-i18n="reelP"></p><div class="reel" id="reel"></div></div></section>
+ <section class="blk alt"><div class="wrap"><p class="eyebrow" data-i18n="placesE"></p><h2 data-i18n="placesH"></h2><p class="lead" data-i18n="placesP"></p><div class="grid" id="placesHome"></div><p style="margin:28px 0 0"><a class="btn" href="#descubre" data-i18n="allPlaces"></a></p></div></section>
+ <section class="blk"><div class="wrap" id="stayHome"></div></section>
+ <section class="blk dark"><div class="wrap"><p class="eyebrow" data-i18n="routeE"></p><h2 data-i18n="routeH"></h2><p class="lead" data-i18n="routeP"></p><div class="cta"><a class="btn" href="#mapa" data-i18n="viewMap"></a><a class="btn ghost" href="#ruta" data-i18n="learnRoute"></a></div></div></section>
+</div>
+
+<div class="page" id="descubre"><section class="blk"><div class="wrap">
+ <h2 data-i18n="discH"></h2><p class="lead" data-i18n="discP"></p><p class="note" style="margin-bottom:24px" data-i18n="legend"></p><div class="grid" id="placesDisc"></div>
+ <h2 style="margin-top:56px" data-i18n="churchH"></h2><p class="lead" data-i18n="churchP"></p><span class="badge ok" data-i18n="confirmed"></span><ol class="plain" id="churches"></ol>
+ <h3 data-i18n="nearbyH"></h3><p data-i18n="nearbyP"></p></div></section></div>
+
+<div class="page" id="hospedaje"><section class="blk"><div class="wrap" id="stayPage"></div></section></div>
+
+<div class="page" id="mapa"><section class="blk"><div class="wrap">
+ <h2 data-i18n="mapH"></h2><p class="lead" data-i18n="mapP"></p><p class="note" style="margin-bottom:24px" data-i18n="legend"></p>
+ <div class="mapgrid"><div class="mapcol"><svg id="map" viewBox="0 0 420 660" role="group" data-aria="mapAlt"></svg><p class="note" style="margin-top:12px" data-i18n="mapNote"></p></div>
+ <div id="panel" aria-live="polite"></div><ol id="stops"></ol></div>
+</div></section></div>
+
+<div class="page" id="ruta"><section class="blk"><div class="wrap">
+ <h2 data-i18n="aboutH"></h2><p class="lead" data-i18n="about1"></p><p class="lead" data-i18n="about2"></p>
+ <h3 data-i18n="statusH"></h3><p class="note" data-i18n="status"></p></div></section></div>
+</main>
+
+<footer><div class="wrap fg">
+ <div><h3 data-i18n="contactH"></h3><p data-i18n="contactPh"></p></div>
+ <div><h3 data-i18n="socialH"></h3><p data-i18n="socialPh"></p></div>
+ <div><h3 data-i18n="langH"></h3><select id="lsel" aria-label="Idioma / Language"><option value="es">Español</option><option value="en">English</option></select>
+ <p style="margin-top:14px;font-size:.85rem;opacity:.8" data-i18n="proto"></p></div>
+</div></footer>
+
+<script src="data/i18n.js"></script>
+<script src="data/places.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
